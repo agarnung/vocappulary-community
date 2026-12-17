@@ -1,0 +1,15 @@
+CeCILL-C Free Software License Agreement
+
+This is a reference file. The complete legal code is available at:
+https://cecill.info/licences/Licence_CeCILL-C_V1-en.txt
+https://cecill.info/licences/Licence_CeCILL-C_V1-fr.txt
+
+Attribution notice for the data used:
+- WOLF French WordNet component distributed through Open Multilingual WordNet.
+- Source: https://github.com/omwn/omw-data
+- File: wns/fra/wn-data-fra.tab
+- Copyright and attribution: WOLF / OMW contributors.
+- License: CeCILL-C.
+
+The data is used as a source of synsets and lemmas. The binary and private
+source code of Vocappulary are not distributed under CeCILL-C.

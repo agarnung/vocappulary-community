@@ -1,0 +1,15 @@
+Creative Commons Attribution 3.0 Unported (CC BY 3.0)
+
+This is a reference file. The complete legal code is available at:
+https://creativecommons.org/licenses/by/3.0/legalcode
+
+Attribution notice for the data used:
+- Open Multilingual WordNet (OMW), MCR Spanish component.
+- Source: https://github.com/omwn/omw-data
+- File: wns/mcr/wn-data-spa.tab
+- Copyright and attribution: Open Multilingual WordNet contributors.
+- License: CC BY 3.0.
+
+You must give appropriate credit, provide a link to the license, and indicate
+if changes were made. You may do so in any reasonable manner, but not in any way
+that suggests the licensor endorses you or your use.

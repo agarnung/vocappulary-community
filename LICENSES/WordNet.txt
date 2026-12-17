@@ -1,0 +1,29 @@
+WordNet Release 3.0
+
+This software and database is being provided to you, the LICENSEE, by
+Princeton University under the following license. By obtaining, using and/or
+copying this software and database, you agree that you have read, understood,
+and will comply with the following terms and conditions.
+
+Permission to use, copy, modify and distribute this software and database and
+its documentation for any purpose and without fee or royalty is hereby granted,
+provided that you agree to comply with the following copyright notice and this
+permission notice, and provided that any copy of any portion of the software
+and/or database and any derivative work that is based on the software and/or
+database (such as a translation, transformation, or adaptation) is accompanied
+by the above copyright notice and this permission notice.
+
+Princeton University makes no representations or warranties, express or implied,
+including but not limited to, warranties of merchantability, fitness for a
+particular purpose, or non-infringement. Princeton University shall not be liable
+for any damages, including special, indirect or consequential damages, arising
+out of or in connection with the use or performance of this software or
+database, even if Princeton University has been advised of the possibility of such
+damages.
+
+The name and trademarks of Princeton University may not be used in advertising
+or publicity pertaining to this software or database without specific, written
+prior permission.
+
+Source: https://wordnet.princeton.edu/
+License: https://wordnet.princeton.edu/license-and-commercial-use

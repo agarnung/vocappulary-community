@@ -1,0 +1,28 @@
+Vocappulary Community — Licencia de uso propietaria
+
+Copyright (c) 2026 Alejandro Garnung Menéndez. Todos los derechos reservados.
+
+Se concede una licencia gratuita, personal, limitada, no exclusiva, no transferible
+y revocable para instalar y usar el binario de Vocappulary Community con fines
+personales o educativos.
+
+No se permite redistribuir, vender, alquilar, sublicenciar, modificar, descompilar,
+desensamblar, aplicar ingeniería inversa ni crear obras derivadas del binario, salvo
+permiso escrito del titular.
+
+No se concede licencia alguna sobre el código fuente. El código fuente no se
+distribuye y sigue siendo propiedad exclusiva del titular.
+
+El uso comercial requiere permiso escrito del titular.
+
+Este binario incluye componentes de terceros bajo sus propias licencias. En particular,
+Qt, PySide6 y shiboken6 se distribuyen bajo LGPLv3; consulta
+THIRD_PARTY_NOTICES.md y LICENSES/ para los avisos, textos completos, enlaces al
+código fuente e instrucciones para sustituir esas bibliotecas.
+
+El software se ofrece «tal cual», sin garantías implícitas. En la medida permitida por
+la ley, la responsabilidad total se limita al importe pagado por la licencia, que en esta
+edición gratuita es cero. No se excluye la responsabilidad por dolo o negligencia grave
+ni la garantía legal de conformidad.
+
+Contacto: soporte.agarnung+vocappulary@gmail.com.
