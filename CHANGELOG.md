@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.1.1 — 2026-12-17
+
+- Corregido el runner de tests para evitar el fallo de cierre de Qt en CI.
+- Los tests se ejecutan con `scripts/run_tests.py`.
+
 ## v2.1.0 — 2026-12-17
 
 - Vocappulary Community deja de ser open source.
