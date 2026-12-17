@@ -4,6 +4,7 @@
 
 - Corregido el runner de tests para evitar el fallo de cierre de Qt en CI.
 - Los tests se ejecutan con `scripts/run_tests.py`.
+- La release se publica a mano desde los artifacts del CI; no hay publicación automática.
 
 ## v2.1.0 — 2026-12-17
 
