@@ -1,6 +1,6 @@
 # Política de privacidad — Vocappulary Community
 
-**Última actualización:** 2026-12-17
+**Última actualización:** 2026-12-24
 
 > Pendiente de revisión legal. No es asesoramiento jurídico.
 
@@ -51,6 +51,22 @@ dolo o negligencia grave.
 La base jurídica del tratamiento local es la ejecución del contrato de uso de la app.
 Como los datos no se envían al titular, el ejercicio de acceso, rectificación,
 supresión y portabilidad se realiza sobre los archivos locales del usuario y sus copias.
+
+## Correo de soporte y descarga
+
+Si escribes a soporte.agarnung+vocappulary@gmail.com, el titular trata tu email y
+el contenido del mensaje para responderte (base: interés legítimo en atenderte o
+ejecución del contrato). Se conservan mientras dure la consulta y, después, el
+tiempo necesario para atender posibles reclamaciones. El buzón lo gestiona Google,
+mediante una cuenta de Gmail, que puede tratar datos fuera del Espacio Económico
+Europeo con las garantías de sus condiciones.
+
+La descarga desde GitHub la trata GitHub como responsable, según su propia
+política de privacidad.
+
+Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición,
+limitación y portabilidad en soporte.agarnung+vocappulary@gmail.com y reclamar ante
+la Agencia Española de Protección de Datos (https://www.aepd.es).
 
 ## Fuentes y revisión
 

@@ -1,6 +1,6 @@
 # Acuerdo de licencia de usuario final (EULA) — Vocappulary Community
 
-**Última actualización:** 2026-12-17
+**Última actualización:** 2026-12-24
 
 > Pendiente de revisión legal. No es asesoramiento jurídico.
 
@@ -85,7 +85,9 @@ El incumplimiento de estas condiciones permite revocar la licencia sin reembolso
 
 ## Ley aplicable
 
-Se aplicará la ley del domicilio del titular, salvo norma imperativa en contrario.
+Se aplica la ley española. Si eres consumidor, puedes reclamar ante los tribunales
+de tu domicilio y conservas la protección de las normas imperativas de tu país de
+residencia en la UE.
 
 ## Fuentes y revisión
 

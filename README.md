@@ -117,13 +117,15 @@ JSON desde Ajustes. Consulta [`PRIVACY.md`](PRIVACY.md) y [`TERMS.md`](TERMS.md)
 
 Vocappulary Community es la edición gratuita. **Vocappulary Pro** añade:
 
-- **EN/FR/IT ↔ ES** y **+16.000 términos**.
+- **EN/FR/IT ↔ ES** y **16.000 entradas** (8 packs de 2.000).
 - Todos los modos: aprender, repasar y rápida.
 - Sesiones de 10/20/50/todas las palabras.
 - Tema oscuro, estadísticas completas y validación tolerante.
 - Sin anuncios.
 
 **Más información y compra:** <https://vocappulary.agarnung.com>
+
+Pro cuesta 9,99 € con IVA incluido, pago único. Cuando se abra la venta, la venderá y cobrará Polar como vendedor registrado (*Merchant of Record*); las condiciones están en <https://vocappulary.agarnung.com/legal/condiciones.html>.
 
 ## Soporte
 
