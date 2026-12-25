@@ -6,8 +6,7 @@
 
 ## Titular
 
-Titular: **Alejandro Garnung Menéndez**, NIF 58433464D, domicilio C/ Hermanos
-Felgueroso, 44, 6.º C, 33205 Gijón (Asturias), España, email
+Titular: **Alejandro Garnung Menéndez** (datos completos en el aviso legal: https://vocappulary.agarnung.com/legal/aviso-legal.html), email
 soporte.agarnung+vocappulary@gmail.com. Producto: Vocappulary Community.
 
 ## Qué datos trata la app
