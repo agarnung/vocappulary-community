@@ -8,7 +8,7 @@ issues, foros o redes.
   credenciales.
 - Usa variables de entorno o el gestor de secretos del CI.
 - Reporta vulnerabilidades por email privado:
-  <mailto:soporte.agarnung+vocappulary@gmail.com>.
+  <mailto:vocappulary@agarnung.com>.
 - No abras issues públicos con detalles de una vulnerabilidad sin coordinar antes.
 
 Este repositorio es solo de distribución. No contiene código fuente ni canal de

@@ -4,7 +4,7 @@ Fecha de revisión de datos: **2026-12-12**.
 
 Si una traducción es incorrecta, falta o sobra una acepción, puedes reportarla:
 
-- Email: <mailto:soporte.agarnung+vocappulary@gmail.com>
+- Email: <mailto:vocappulary@agarnung.com>
 
 Incluye, si puedes:
 

@@ -129,7 +129,7 @@ Pro cuesta 9,99 € con IVA incluido, pago único. Cuando se abra la venta, la v
 
 ## Soporte
 
-- Email: <mailto:soporte.agarnung+vocappulary@gmail.com>
+- Email: <mailto:vocappulary@agarnung.com>
 - Seguridad: consulta [`SECURITY.md`](SECURITY.md).
 - Correcciones de traducción: [`docs/CORRECCIONES.md`](docs/CORRECCIONES.md).
 

@@ -7,7 +7,7 @@
 ## Titular y producto
 
 Titular: **Alejandro Garnung Menéndez** (datos completos en el aviso legal: https://vocappulary.agarnung.com/legal/aviso-legal.html), email
-soporte.agarnung+vocappulary@gmail.com. Producto: Vocappulary Community.
+vocappulary@agarnung.com. Producto: Vocappulary Community.
 
 ## Uso de la app
 
@@ -57,4 +57,4 @@ Correcciones: [`docs/CORRECCIONES.md`](docs/CORRECCIONES.md).
 
 ## Contacto
 
-Soporte y consultas: soporte.agarnung+vocappulary@gmail.com.
+Soporte y consultas: vocappulary@agarnung.com.

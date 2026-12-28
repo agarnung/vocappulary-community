@@ -7,7 +7,7 @@
 ## Titular
 
 Titular: **Alejandro Garnung Menéndez** (datos completos en el aviso legal: https://vocappulary.agarnung.com/legal/aviso-legal.html), email
-soporte.agarnung+vocappulary@gmail.com. Producto: Vocappulary Community.
+vocappulary@agarnung.com. Producto: Vocappulary Community.
 
 ## Qué datos trata la app
 
@@ -53,18 +53,18 @@ supresión y portabilidad se realiza sobre los archivos locales del usuario y su
 
 ## Correo de soporte y descarga
 
-Si escribes a soporte.agarnung+vocappulary@gmail.com, el titular trata tu email y
+Si escribes a vocappulary@agarnung.com, el titular trata tu email y
 el contenido del mensaje para responderte (base: interés legítimo en atenderte o
 ejecución del contrato). Se conservan mientras dure la consulta y, después, el
 tiempo necesario para atender posibles reclamaciones. El buzón lo gestiona Google,
-mediante una cuenta de Gmail, que puede tratar datos fuera del Espacio Económico
+mediante una cuenta de Gmail (los correos a vocappulary@agarnung.com los reenvía Porkbun, el proveedor del dominio), que puede tratar datos fuera del Espacio Económico
 Europeo con las garantías de sus condiciones.
 
 La descarga desde GitHub la trata GitHub como responsable, según su propia
 política de privacidad.
 
 Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición,
-limitación y portabilidad en soporte.agarnung+vocappulary@gmail.com y reclamar ante
+limitación y portabilidad en vocappulary@agarnung.com y reclamar ante
 la Agencia Española de Protección de Datos (https://www.aepd.es).
 
 ## Fuentes y revisión
@@ -77,4 +77,4 @@ Correcciones: [`docs/CORRECCIONES.md`](docs/CORRECCIONES.md).
 
 ## Contacto
 
-Para consultas de privacidad: soporte.agarnung+vocappulary@gmail.com.
+Para consultas de privacidad: vocappulary@agarnung.com.
