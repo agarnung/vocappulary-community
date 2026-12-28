@@ -1,151 +1,99 @@
-# Vocappulary Community
+# Vocappulary Community — descargas
+<!-- GitHub topics: vocabulary, language-learning, spaced-repetition, english, spanish, flashcards, desktop-app, pyside6 -->
 
-Edición gratuita de Vocappulary: app de escritorio para practicar vocabulario
-inglés ↔ español con repetición espaciada y una interfaz moderna.
-
-**150 términos** en inglés, una palabra y una traducción por entrada. Sin cuenta,
-sin anuncios y sin conexión: el progreso se guarda en tu equipo.
+Binarios gratis de **Vocappulary Community**: app de escritorio para practicar vocabulario **inglés → español** con repetición espaciada. 150 palabras de uso frecuente revisadas, sin cuenta, sin anuncios y sin conexión: el progreso se guarda en tu equipo.
 
 <p align="center">
-  <img src="assets/app.png" alt="Vocappulary Community" width="760">
+  <a href="https://github.com/agarnung/vocappulary-community/releases/latest"><img src="https://img.shields.io/badge/Descargar-gratis-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Descargar gratis" height="32"></a>
+  &nbsp;
+  <a href="https://vocappulary.agarnung.com/?ref=vocappulary-community"><img src="https://img.shields.io/badge/Web-vocappulary.agarnung.com-22D3EE?style=for-the-badge&logoColor=black" alt="Web de Vocappulary" height="32"></a>
 </p>
 
-<p align="center">
-  <img src="assets/game.png" alt="Sesión Community" width="370">
-  <img src="assets/results.png" alt="Resultados Community" width="370">
-</p>
+<p align="center"><img src="assets/app.png" alt="Vocappulary Community: pantalla de inicio" width="760"></p>
 
-<p align="center">
-  <img src="assets/stats.png" alt="Estadísticas Community" width="370">
-  <img src="assets/settings.png" alt="Ajustes Community" width="370">
-</p>
+Este repositorio **solo contiene binarios, sumas de comprobación y textos legales**. No hay código fuente.
 
 ## Descarga
 
-Descarga el paquete de tu sistema desde
-[Releases](https://github.com/agarnung/vocappulary-community/releases/latest).
+Última versión: [Releases](https://github.com/agarnung/vocappulary-community/releases/latest).
 
-Cada release incluye:
+| Sistema | Paquete |
+|---|---|
+| Windows 10 u 11 de 64 bits | [`VocappularyCommunity-windows.zip`](https://github.com/agarnung/vocappulary-community/releases/latest/download/VocappularyCommunity-windows.zip) |
+| Linux x86-64 con glibc 2.39 o posterior (Ubuntu 24.04, Debian 13…) | [`VocappularyCommunity-linux.tar.gz`](https://github.com/agarnung/vocappulary-community/releases/latest/download/VocappularyCommunity-linux.tar.gz) |
+| macOS 12 o posterior (sin notarizar) | [`VocappularyCommunity-macos.tar.gz`](https://github.com/agarnung/vocappulary-community/releases/latest/download/VocappularyCommunity-macos.tar.gz) |
 
-- `VocappularyCommunity-windows.zip`
-- `VocappularyCommunity-macos.tar.gz`
-- `VocappularyCommunity-linux.tar.gz`
-- `SHA256SUMS.txt`
-- `LICENSE`, `EULA.md`, `PRIVACY.md`, `TERMS.md`,
-  `THIRD_PARTY_NOTICES.md` y `LICENSES/`
+No necesitas Python ni instalar nada más. Interfaz en español, inglés y francés.
 
-No se distribuye código fuente. El binario se rige por el
-[`EULA.md`](EULA.md).
+## Instalar
 
-## Requisitos por sistema
+- **Windows:** clic derecho en el zip → **Extraer todo** y abre `VocappularyCommunity.exe` dentro de la carpeta (no desde el zip). El binario no está firmado: si sale «Windows protegió su PC», **Más información → Ejecutar de todas formas**.
+- **Linux:** `tar -xzf VocappularyCommunity-linux.tar.gz` y ejecuta `VocappularyCommunity/VocappularyCommunity`. Si faltan bibliotecas: `sudo apt install libegl1 libxkbcommon-x11-0 libxcb-cursor0`.
+- **macOS:** descomprime el `.tar.gz` y abre `VocappularyCommunity.app`. Si macOS la bloquea, **Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente**.
 
-### Windows
+## Comprobar la descarga
 
-- Windows 10 u 11 de 64 bits.
-- No necesitas Python ni instalar dependencias.
-- Descomprime el ZIP y ejecuta `VocappularyCommunity.exe`.
-
-### macOS
-
-- macOS 12 o superior.
-- No necesitas Python ni instalar dependencias.
-- Descomprime el `.tar.gz` y abre `VocappularyCommunity.app` o el binario
-  incluido, según el paquete.
-- Si macOS bloquea la app por no estar notarizada, abre Ajustes del Sistema →
-  Privacidad y seguridad y permite la ejecución.
-
-### Linux
-
-- Linux x86_64 con glibc 2.35 o superior (Ubuntu 22.04 o equivalente).
-- No necesitas Python.
-- Descomprime el `.tar.gz` y ejecuta `VocappularyCommunity`.
-- Si faltan bibliotecas del sistema:
-  `sudo apt install libegl1 libxkbcommon-x11-0 libxcb-cursor0`.
-
-## Verificación SHA256
-
-Descarga también `SHA256SUMS.txt` y comprueba el paquete antes de ejecutarlo.
-
-Linux:
+Cada release trae [`SHA256SUMS.txt`](https://github.com/agarnung/vocappulary-community/releases/latest/download/SHA256SUMS.txt):
 
 ```bash
-sha256sum -c SHA256SUMS.txt
+sha256sum -c --ignore-missing SHA256SUMS.txt          # Linux
+shasum -a 256 -c --ignore-missing SHA256SUMS.txt      # macOS
 ```
-
-macOS:
-
-```bash
-shasum -a 256 -c SHA256SUMS.txt
-```
-
-Windows PowerShell:
 
 ```powershell
-Get-FileHash .\VocappularyCommunity-windows.zip -Algorithm SHA256
+Get-FileHash .\VocappularyCommunity-windows.zip -Algorithm SHA256   # Windows: compara con SHA256SUMS.txt
 ```
-
-Compara el valor con la línea correspondiente de `SHA256SUMS.txt`.
 
 ## Qué incluye
 
-- **Inglés → Español** con 150 palabras de uso frecuente revisadas.
-- **Validación exacta**: mayúsculas y espacios; sin tildes, plurales, artículos ni
-  erratas. Las alternativas separadas por `/` siguen valiendo si coinciden
-  exactamente.
-- **Repetición espaciada** tipo Leitner: las palabras difíciles vuelven antes; las
-  aprendidas descansan.
-- **Modo de práctica**: aprender.
-- **Estadísticas básicas**: respuestas, precisión y racha actual.
-- **Resultados de sesión** con opción de repetir solo las falladas.
-- **Tema claro**; interfaz en español, inglés y francés.
-- **Atajos de teclado**: `Enter` comprobar/continuar, `Esc` volver, `Ctrl+H` pista.
-- **Datos guardados** en la carpeta de usuario, no en la carpeta de la app.
+<p align="center">
+  <img src="assets/game.png" alt="Vocappulary Community: sesión de práctica" width="370">
+  <img src="assets/results.png" alt="Vocappulary Community: resultados de la sesión" width="370">
+</p>
 
-## Datos y privacidad
+- **Inglés → español** con 150 palabras de uso frecuente.
+- **Repetición espaciada** tipo Leitner: las palabras difíciles vuelven antes y las aprendidas descansan.
+- **Resultados de sesión**, con opción de repetir solo las falladas, y **estadísticas básicas** (respuestas, precisión y racha).
+- **Validación exacta**: ignora mayúsculas y espacios, pero no tildes, plurales, artículos ni erratas. Valen las alternativas separadas por `/`.
+- **Atajos de teclado**: `Enter` comprobar o continuar, `Esc` volver, `Ctrl+H` pista.
+- Copia de seguridad en JSON desde Ajustes.
 
-La app guarda los ajustes, estadísticas y el estado de repetición espaciada **solo
-en tu equipo**, en la carpeta de datos de la aplicación:
+<p align="center">
+  <img src="assets/stats.png" alt="Vocappulary Community: estadísticas" width="370">
+  <img src="assets/settings.png" alt="Vocappulary Community: ajustes" width="370">
+</p>
 
-- **Windows**: `%APPDATA%\Vocappulary`
-- **macOS**: `~/Library/Application Support/Vocappulary`
-- **Linux**: `~/.local/share/vocappulary`
+## Tus datos
 
-No se envían esos datos a ningún servidor. Puedes exportar e importar una copia
-JSON desde Ajustes. Consulta [`PRIVACY.md`](PRIVACY.md) y [`TERMS.md`](TERMS.md).
+Ajustes, estadísticas y repetición espaciada se guardan **solo en tu equipo** y no se envían a ningún servidor:
 
-## Vocappulary Pro
+| Sistema | Carpeta |
+|---|---|
+| Windows | `%APPDATA%\Vocappulary` |
+| macOS | `~/Library/Application Support/Vocappulary` |
+| Linux | `~/.local/share/vocappulary` |
 
-Vocappulary Community es la edición gratuita. **Vocappulary Pro** añade:
+Más detalle en [`PRIVACY.md`](PRIVACY.md).
 
-- **EN/FR/IT ↔ ES** y **16.000 entradas** (8 packs de 2.000).
-- Todos los modos: aprender, repasar y rápida.
-- Sesiones de 10/20/50/todas las palabras.
-- Tema oscuro, estadísticas completas y validación tolerante.
-- Sin anuncios.
+## ¿Quieres más idiomas y palabras?
 
-**Más información y compra:** <https://vocappulary.agarnung.com>
+Eso es **Vocappulary Pro**: inglés, francés e italiano → español, 16.000 entradas en 21 temas, todos los modos (aprender, repasar y rápida), tema oscuro, estadísticas completas y validación tolerante. **9,99 € con IVA incluido, pago único.**
 
-Pro cuesta 9,99 € con IVA incluido, pago único. Cuando se abra la venta, la venderá y cobrará Polar como vendedor registrado (*Merchant of Record*); las condiciones están en <https://vocappulary.agarnung.com/legal/condiciones.html>.
+👉 [vocappulary.agarnung.com](https://vocappulary.agarnung.com/?ref=vocappulary-community)
+
+## ¿Te resulta útil?
+
+Vocappulary Community es gratis. Si te sirve, puedes invitarme a un café:
+
+<a href="https://www.buymeacoffee.com/agarnung"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-agarnung-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy me a coffee" height="28"></a>
 
 ## Soporte
 
-- Email: <mailto:vocappulary@agarnung.com>
-- Seguridad: consulta [`SECURITY.md`](SECURITY.md).
-- Correcciones de traducción: [`docs/CORRECCIONES.md`](docs/CORRECCIONES.md).
+- Correo: vocappulary@agarnung.com
+- Seguridad: [`SECURITY.md`](SECURITY.md) · Correcciones de traducción: [`docs/CORRECCIONES.md`](docs/CORRECCIONES.md) · Cambios: [`CHANGELOG.md`](CHANGELOG.md)
 
 ## Legal
 
-- [`LICENSE`](LICENSE): licencia de uso propietaria y gratuita.
-- [`EULA.md`](EULA.md): acuerdo completo de uso.
-- [`PRIVACY.md`](PRIVACY.md): privacidad y datos locales.
-- [`TERMS.md`](TERMS.md): términos de uso.
-- [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md): Qt/PySide6, Nuitka,
-  Python, ICU, OpenSSL y fuentes de datos.
-- [`LICENSES/`](LICENSES/): textos completos o enlaces oficiales de licencias.
-
-## Código fuente
-
-Este repositorio es **solo de distribución**: binarios, documentación y avisos
-legales. **No contiene código fuente.** El código de Vocappulary es privado y no se
-distribuye. Las bibliotecas de terceros incluidas se rigen por sus propias
-licencias; consulta [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+- Licencia de uso gratuita: [`LICENSE`](LICENSE) y [`EULA.md`](EULA.md) · Términos: [`TERMS.md`](TERMS.md) · Privacidad: [`PRIVACY.md`](PRIVACY.md).
+- Avisos de terceros (Qt/PySide6, Nuitka, Python, ICU, OpenSSL y fuentes de datos): [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) y [`LICENSES/`](LICENSES/).
+- Titular: Alejandro Garnung Menéndez ([aviso legal](https://vocappulary.agarnung.com/legal/aviso-legal.html)).
