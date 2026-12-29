@@ -53,6 +53,7 @@ Get-FileHash .\VocappularyCommunity-windows.zip -Algorithm SHA256   # Windows: c
 
 - **Inglés → español** con 150 palabras de uso frecuente.
 - **Repetición espaciada** tipo Leitner: las palabras difíciles vuelven antes y las aprendidas descansan.
+- **Tres modos**: aprender, repasar o sesión rápida, con sesiones de 10, 20, 50 o **todas las palabras**.
 - **Resultados de sesión**, con opción de repetir solo las falladas, y **estadísticas básicas** (respuestas, precisión y racha).
 - **Validación exacta**: ignora mayúsculas y espacios, pero no tildes, plurales, artículos ni erratas. Valen las alternativas separadas por `/`.
 - **Atajos de teclado**: `Enter` comprobar o continuar, `Esc` volver, `Ctrl+H` pista.
@@ -76,7 +77,7 @@ Más detalle en [`PRIVACY.md`](PRIVACY.md).
 
 ## ¿Quieres más idiomas y palabras?
 
-Eso es **Vocappulary Pro**: inglés, francés e italiano → español, 16.000 entradas en 21 temas, todos los modos (aprender, repasar y rápida), tema oscuro, estadísticas completas y validación tolerante. **9,99 € con IVA incluido, pago único.**
+Eso es **Vocappulary Pro**: inglés, francés e italiano → español, 16.000 entradas en 21 temas, tema oscuro, estadísticas completas y validación tolerante. **9,99 € con IVA incluido, pago único.**
 
 👉 [vocappulary.agarnung.com](https://vocappulary.agarnung.com/?ref=vocappulary-community)
 

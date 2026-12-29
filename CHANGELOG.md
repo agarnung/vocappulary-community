@@ -1,5 +1,11 @@
 # Novedades
 
+## 2.1.5 — 29/12/2026
+
+- Los tres modos (aprender, repasar y sesión rápida) y sesiones de 10, 20, 50 o todas las palabras, ahora también gratis.
+- Opciones de la sesión en Inicio: dirección, modo, tema y número de palabras.
+- El progreso muestra las palabras vistas y las aprendidas.
+
 ## 2.1.4 — 29/12/2026
 
 - Cada sesión mezcla repaso y palabras nuevas: las falladas ya no llenan todas las sesiones del día.
