@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.1.2 — 2026-12-29
+
+- Corregido: «Comenzar sesión» no hacía nada con versiones recientes de PySide6.
+
 ## v2.1.1 — 2026-12-17
 
 - Corregido el runner de tests para evitar el fallo de cierre de Qt en CI.
