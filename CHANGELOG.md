@@ -3,6 +3,7 @@
 ## v2.1.2 — 2026-12-29
 
 - Corregido: «Comenzar sesión» no hacía nada con versiones recientes de PySide6.
+- Binarios para Windows y Linux; macOS, próximamente.
 
 ## v2.1.1 — 2026-12-17
 

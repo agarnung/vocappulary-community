@@ -21,7 +21,7 @@ Este repositorio **solo contiene binarios, sumas de comprobación y textos legal
 |---|---|
 | Windows 10 u 11 de 64 bits | [`VocappularyCommunity-windows.zip`](https://github.com/agarnung/vocappulary-community/releases/latest/download/VocappularyCommunity-windows.zip) |
 | Linux x86-64 con glibc 2.39 o posterior (Ubuntu 24.04, Debian 13…) | [`VocappularyCommunity-linux.tar.gz`](https://github.com/agarnung/vocappulary-community/releases/latest/download/VocappularyCommunity-linux.tar.gz) |
-| macOS 12 o posterior (sin notarizar) | [`VocappularyCommunity-macos.tar.gz`](https://github.com/agarnung/vocappulary-community/releases/latest/download/VocappularyCommunity-macos.tar.gz) |
+| macOS | Próximamente |
 
 No necesitas Python ni instalar nada más. Interfaz en español, inglés y francés.
 
@@ -29,7 +29,6 @@ No necesitas Python ni instalar nada más. Interfaz en español, inglés y franc
 
 - **Windows:** clic derecho en el zip → **Extraer todo** y abre `VocappularyCommunity.exe` dentro de la carpeta (no desde el zip). El binario no está firmado: si sale «Windows protegió su PC», **Más información → Ejecutar de todas formas**.
 - **Linux:** `tar -xzf VocappularyCommunity-linux.tar.gz` y ejecuta `VocappularyCommunity/VocappularyCommunity`. Si faltan bibliotecas: `sudo apt install libegl1 libxkbcommon-x11-0 libxcb-cursor0`.
-- **macOS:** descomprime el `.tar.gz` y abre `VocappularyCommunity.app`. Si macOS la bloquea, **Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente**.
 
 ## Comprobar la descarga
 
@@ -37,7 +36,6 @@ Cada release trae [`SHA256SUMS.txt`](https://github.com/agarnung/vocappulary-com
 
 ```bash
 sha256sum -c --ignore-missing SHA256SUMS.txt          # Linux
-shasum -a 256 -c --ignore-missing SHA256SUMS.txt      # macOS
 ```
 
 ```powershell
@@ -70,7 +68,6 @@ Ajustes, estadísticas y repetición espaciada se guardan **solo en tu equipo** 
 | Sistema | Carpeta |
 |---|---|
 | Windows | `%APPDATA%\Vocappulary` |
-| macOS | `~/Library/Application Support/Vocappulary` |
 | Linux | `~/.local/share/vocappulary` |
 
 Más detalle en [`PRIVACY.md`](PRIVACY.md).
