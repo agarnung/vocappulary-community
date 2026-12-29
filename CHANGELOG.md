@@ -1,5 +1,10 @@
 # Novedades
 
+## 2.1.4 — 29/12/2026
+
+- Cada sesión mezcla repaso y palabras nuevas: las falladas ya no llenan todas las sesiones del día.
+- «Pendientes» cuenta solo las palabras vistas que toca repasar, y el progreso dice «aprendidas».
+
 ## 2.1.3 — 29/12/2026
 
 - Corregido: «Comenzar sesión» no hacía nada.
