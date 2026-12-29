@@ -2,7 +2,6 @@
 
 **Última actualización:** 2026-12-24
 
-> Pendiente de revisión legal. No es asesoramiento jurídico.
 
 ## Titular
 

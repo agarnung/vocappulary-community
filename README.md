@@ -7,6 +7,8 @@ Binarios gratis de **Vocappulary Community**: app de escritorio para practicar v
   <a href="https://github.com/agarnung/vocappulary-community/releases/latest"><img src="https://img.shields.io/badge/Descargar-gratis-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Descargar gratis" height="32"></a>
   &nbsp;
   <a href="https://vocappulary.agarnung.com/?ref=vocappulary-community"><img src="https://img.shields.io/badge/Web-vocappulary.agarnung.com-22D3EE?style=for-the-badge&logoColor=black" alt="Web de Vocappulary" height="32"></a>
+  &nbsp;
+  <a href="https://www.buymeacoffee.com/agarnung"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-agarnung-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy me a coffee" height="32"></a>
 </p>
 
 <p align="center"><img src="assets/app.png" alt="Vocappulary Community: pantalla de inicio" width="760"></p>
@@ -23,7 +25,7 @@ Este repositorio **solo contiene binarios, sumas de comprobación y textos legal
 | Linux x86-64 con glibc 2.39 o posterior (Ubuntu 24.04, Debian 13…) | [`VocappularyCommunity-linux.tar.gz`](https://github.com/agarnung/vocappulary-community/releases/latest/download/VocappularyCommunity-linux.tar.gz) |
 | macOS | Próximamente |
 
-No necesitas Python ni instalar nada más. Interfaz en español, inglés y francés.
+No necesitas Python ni instalar nada más. Interfaz en español, inglés, francés e italiano.
 
 ## Instalar
 
