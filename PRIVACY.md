@@ -1,6 +1,6 @@
 # Política de privacidad — Vocappulary Community
 
-**Última actualización:** 2026-12-24
+**Última actualización:** 2026-12-30
 
 
 ## Titular
@@ -46,9 +46,9 @@ dolo o negligencia grave.
 
 ## Base jurídica y derechos
 
-La base jurídica del tratamiento local es la ejecución del contrato de uso de la app.
-Como los datos no se envían al titular, el ejercicio de acceso, rectificación,
-supresión y portabilidad se realiza sobre los archivos locales del usuario y sus copias.
+Esos archivos se quedan en tu equipo y el titular no tiene acceso a ellos, así que
+no los trata: los consultas, corriges, exportas o borras tú mismo desde la app
+(Ajustes) o en la carpeta de datos.
 
 ## Correo de soporte y descarga
 
